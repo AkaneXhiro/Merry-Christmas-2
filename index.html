@@ -1,0 +1,1653 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Merry Christmas, Anjali ✨</title>
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Fonts: Playfair Display, Great Vibes & Quicksand -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Quicksand:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            serif: ['"Playfair Display"', 'Georgia', 'serif'],
+            script: ['"Great Vibes"', 'cursive'],
+            sans: ['"Quicksand"', 'system-ui', 'sans-serif'],
+          },
+          colors: {
+            royal: {
+              900: '#102042',
+              800: '#193261',
+              700: '#24457d',
+            },
+            champagne: {
+              50: '#fffdf7',
+              100: '#fff7e2',
+              200: '#fce7b2',
+              300: '#f5ce78',
+              400: '#e8b048',
+              500: '#d29128',
+            },
+            cranberry: {
+              500: '#c92a42',
+              600: '#a81e34',
+              700: '#821426',
+            },
+            pine: {
+              500: '#1f7a56',
+              600: '#165e41',
+            },
+          },
+        },
+      },
+    };
+  </script>
+
+  <style>
+    /* =========================================================
+       BRIGHT, JOYFUL, COZY CHRISTMAS WONDERLAND ATMOSPHERE
+    ========================================================== */
+    * {
+      box-sizing: border-box;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    html,
+    body {
+      margin: 0;
+      padding: 0;
+      min-height: 100%;
+      overflow-x: hidden;
+      background: linear-gradient(180deg, #13254a 0%, #1d396b 45%, #2a4b7c 75%, #1c3156 100%);
+      color: #fffdf8;
+      font-family: 'Quicksand', sans-serif;
+    }
+
+    /* Full-Screen Dreamy Blurred Snow-Covered Christmas Cottage Scene */
+    .cottage-backdrop {
+      position: fixed;
+      inset: -16px;
+      z-index: 0;
+      pointer-events: none;
+      overflow: hidden;
+      filter: blur(4.5px) saturate(1.2) brightness(1.06);
+      transform: scale(1.04);
+      transition: filter 1.1s ease;
+    }
+
+    .cottage-backdrop svg {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      display: block;
+    }
+
+    /* Extra Warm Glow on Page 5 Finale */
+    .window-glow {
+      transition: filter 1.1s ease, opacity 1.1s ease;
+    }
+    body.extra-warm .window-glow {
+      filter: brightness(1.55) drop-shadow(0 0 32px rgba(255, 214, 112, 0.98));
+    }
+
+    /* Soft Chimney Smoke Drift */
+    .smoke-puff {
+      animation: smokeDrift 9s ease-in-out infinite;
+    }
+    .smoke-puff-2 {
+      animation: smokeDrift 11s ease-in-out 2.5s infinite;
+    }
+    .smoke-puff-3 {
+      animation: smokeDrift 13s ease-in-out 5s infinite;
+    }
+    @keyframes smokeDrift {
+      0% { transform: translate(0px, 0px) scale(0.85); opacity: 0; }
+      25% { opacity: 0.38; }
+      100% { transform: translate(34px, -95px) scale(1.8); opacity: 0; }
+    }
+
+    /* Roof Fairy Lights Twinkle */
+    .roof-bulb {
+      animation: bulbTwinkle 2.4s ease-in-out infinite alternate;
+    }
+    .roof-bulb:nth-child(odd) { animation-delay: 0.6s; }
+    .roof-bulb:nth-child(3n) { animation-delay: 1.3s; }
+    @keyframes bulbTwinkle {
+      0% { opacity: 0.5; transform: scale(0.92); }
+      100% { opacity: 1; transform: scale(1.12); }
+    }
+
+    /* Warm, Bright Ambient Overlay (Never Gloomy!) */
+    .ambient-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 1;
+      pointer-events: none;
+      background:
+        radial-gradient(circle at 50% 30%, rgba(255, 224, 140, 0.16) 0%, rgba(20, 38, 74, 0.34) 68%, rgba(14, 26, 52, 0.56) 100%);
+      transition: background 1.1s ease;
+    }
+    body.extra-warm .ambient-overlay {
+      background:
+        radial-gradient(circle at 50% 35%, rgba(255, 218, 122, 0.28) 0%, rgba(34, 44, 74, 0.25) 68%, rgba(16, 26, 48, 0.48) 100%);
+    }
+
+    /* Multi-Layered Snowfall, Warm Bokeh & Fireflies Canvas */
+    #snowCanvas {
+      position: fixed;
+      inset: 0;
+      width: 100%;
+      height: 100%;
+      z-index: 2;
+      pointer-events: none;
+    }
+
+    /* =========================================================
+       TOP VIEWPORT TWINKLING CHRISTMAS FAIRY LIGHTS
+    ========================================================== */
+    .top-fairy-lights {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      height: 44px;
+      z-index: 30;
+      pointer-events: none;
+      overflow: hidden;
+    }
+    .top-bulb {
+      animation: topBulbGlow 2.2s ease-in-out infinite alternate;
+    }
+    .top-bulb:nth-child(2n) { animation-delay: 0.5s; }
+    .top-bulb:nth-child(3n) { animation-delay: 1.1s; }
+    .top-bulb:nth-child(4n) { animation-delay: 1.7s; }
+    @keyframes topBulbGlow {
+      0% { opacity: 0.55; filter: drop-shadow(0 0 4px rgba(255, 220, 130, 0.4)); }
+      100% { opacity: 1; filter: drop-shadow(0 0 12px rgba(255, 226, 145, 0.95)); }
+    }
+
+    /* =========================================================
+       LUMINOUS WARM FROSTED GLASS CARDS & FESTIVE BUTTONS
+    ========================================================== */
+    .festive-glass {
+      background: linear-gradient(
+        155deg,
+        rgba(255, 250, 238, 0.22) 0%,
+        rgba(255, 240, 210, 0.12) 52%,
+        rgba(25, 45, 84, 0.38) 100%
+      );
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      border: 1.5px solid rgba(245, 206, 120, 0.48);
+      box-shadow:
+        0 20px 55px rgba(8, 18, 40, 0.42),
+        0 0 40px rgba(245, 206, 120, 0.14),
+        inset 0 1px 0 rgba(255, 253, 245, 0.36);
+    }
+
+    .reveal-box-glow {
+      background: linear-gradient(
+        135deg,
+        rgba(255, 246, 220, 0.28) 0%,
+        rgba(245, 206, 120, 0.16) 100%
+      );
+      border: 1.5px solid rgba(252, 231, 178, 0.65);
+      box-shadow:
+        0 10px 28px rgba(232, 176, 72, 0.2),
+        inset 0 1px 0 rgba(255, 255, 255, 0.4);
+    }
+
+    .pop-in {
+      animation: popIn 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    @keyframes popIn {
+      0% { transform: scale(0.95); opacity: 0.6; }
+      60% { transform: scale(1.02); opacity: 1; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    .btn-gold {
+      background: linear-gradient(135deg, #fff1c2 0%, #f5ce78 48%, #d99930 100%);
+      color: #2b1806;
+      box-shadow: 0 10px 26px rgba(232, 176, 72, 0.38);
+      transition: transform 0.22s ease, box-shadow 0.22s ease, filter 0.22s ease;
+    }
+    .btn-gold:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 14px 32px rgba(245, 206, 120, 0.52);
+      filter: brightness(1.04);
+    }
+    .btn-gold:active {
+      transform: translateY(0) scale(0.97);
+    }
+
+    .nav-pill {
+      background: rgba(18, 35, 68, 0.8);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+      border: 1px solid rgba(245, 206, 120, 0.4);
+      box-shadow: 0 12px 30px rgba(6, 14, 32, 0.45);
+      transition: opacity 0.45s ease, transform 0.45s ease;
+    }
+    .nav-pill.nav-hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, 24px);
+    }
+
+    .warm-title-glow {
+      text-shadow: 0 2px 22px rgba(252, 224, 152, 0.45);
+    }
+
+    /* Smooth Page Transitions */
+    .page-section {
+      display: none;
+      opacity: 0;
+      transform: translateY(14px);
+      transition: opacity 0.45s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .page-section.active {
+      display: block;
+    }
+    .page-section.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    /* =========================================================
+       PAGE 1: SUPER ENHANCED 3D CRANBERRY & GOLD GIFT BOX
+    ========================================================== */
+    .gift-stage {
+      position: relative;
+      width: 224px;
+      height: 224px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .gift-halo {
+      position: absolute;
+      inset: -14px;
+      border-radius: 50%;
+      background: radial-gradient(circle, rgba(255, 226, 142, 0.44) 0%, rgba(201, 42, 66, 0.22) 50%, transparent 72%);
+      filter: blur(14px);
+      animation: haloPulse 3.4s ease-in-out infinite;
+      pointer-events: none;
+    }
+    @keyframes haloPulse {
+      0%, 100% { transform: scale(0.94); opacity: 0.78; }
+      50% { transform: scale(1.08); opacity: 1; }
+    }
+
+    /* Orbiting Golden Sparkles Around Gift Box */
+    .orbit-sparkle {
+      position: absolute;
+      color: #ffe8a3;
+      font-size: 16px;
+      pointer-events: none;
+      animation: orbitFloat 3.6s ease-in-out infinite;
+      text-shadow: 0 0 10px rgba(255, 224, 130, 0.9);
+    }
+    .orbit-1 { top: 10px; left: 16px; animation-delay: 0s; }
+    .orbit-2 { top: 22px; right: 12px; animation-delay: 0.9s; font-size: 13px; }
+    .orbit-3 { bottom: 26px; left: 10px; animation-delay: 1.6s; font-size: 14px; }
+    .orbit-4 { bottom: 18px; right: 18px; animation-delay: 2.3s; }
+    @keyframes orbitFloat {
+      0%, 100% { transform: translateY(0) scale(0.85); opacity: 0.65; }
+      50% { transform: translateY(-9px) scale(1.2); opacity: 1; }
+    }
+
+    .gift-box {
+      position: relative;
+      width: 184px;
+      height: 184px;
+      cursor: pointer;
+      animation: giftBob 3.4s ease-in-out infinite;
+      transition: transform 0.3s ease;
+    }
+    .gift-box:hover {
+      transform: scale(1.06) rotate(-1.5deg);
+    }
+    @keyframes giftBob {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-8px); }
+    }
+
+    .gift-base {
+      position: absolute;
+      bottom: 4px;
+      left: 18px;
+      width: 148px;
+      height: 112px;
+      border-radius: 16px;
+      background: linear-gradient(150deg, #dc334e 0%, #b31d35 55%, #7e1123 100%);
+      box-shadow:
+        0 22px 42px rgba(24, 6, 12, 0.5),
+        inset 0 2px 8px rgba(255, 220, 220, 0.28),
+        inset 0 -10px 18px rgba(0, 0, 0, 0.3);
+      overflow: hidden;
+    }
+    /* Glossy Highlight Sheen */
+    .gift-base::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 10px;
+      width: 34px;
+      height: 100%;
+      background: linear-gradient(90deg, rgba(255, 255, 255, 0.18), transparent);
+      pointer-events: none;
+    }
+
+    .gift-ribbon-v {
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 24px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #c98a24, #fff5d4, #f5ce78, #b8791a);
+      box-shadow: 0 0 12px rgba(255, 224, 140, 0.4);
+    }
+    .gift-ribbon-h {
+      position: absolute;
+      left: 0;
+      right: 0;
+      top: 48%;
+      height: 20px;
+      transform: translateY(-50%);
+      background: linear-gradient(180deg, #c98a24, #fff5d4, #f5ce78, #b8791a);
+    }
+
+    .gift-lid {
+      position: absolute;
+      top: 38px;
+      left: 10px;
+      width: 164px;
+      height: 36px;
+      border-radius: 12px;
+      background: linear-gradient(150deg, #e53d58 0%, #b82039 100%);
+      box-shadow:
+        0 10px 20px rgba(0, 0, 0, 0.32),
+        inset 0 2px 5px rgba(255, 235, 235, 0.3);
+      z-index: 3;
+      transition: transform 0.72s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.6s ease;
+    }
+    .gift-lid::after {
+      content: '';
+      position: absolute;
+      top: 0;
+      bottom: 0;
+      left: 50%;
+      width: 24px;
+      transform: translateX(-50%);
+      background: linear-gradient(90deg, #c98a24, #fff5d4, #f5ce78, #b8791a);
+    }
+
+    .gift-bow {
+      position: absolute;
+      top: 6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 92px;
+      height: 38px;
+      z-index: 4;
+      transition: transform 0.72s ease, opacity 0.6s ease;
+    }
+    .gift-bow-left,
+    .gift-bow-right {
+      position: absolute;
+      top: 4px;
+      width: 44px;
+      height: 30px;
+      border: 6px solid #f5ce78;
+      border-radius: 50% 50% 10% 50%;
+      background: rgba(255, 238, 186, 0.16);
+      box-shadow: 0 0 16px rgba(245, 206, 120, 0.6);
+    }
+    .gift-bow-left { left: 2px; transform: rotate(-16deg); }
+    .gift-bow-right { right: 2px; border-radius: 50% 50% 50% 10%; transform: rotate(16deg); }
+    .gift-bow-knot {
+      position: absolute;
+      left: 50%;
+      top: 16px;
+      width: 18px;
+      height: 18px;
+      transform: translateX(-50%);
+      border-radius: 9999px;
+      background: radial-gradient(circle at 35% 35%, #fff8dc, #d99930);
+      box-shadow: 0 0 10px rgba(255, 224, 130, 0.8);
+    }
+
+    /* Gently Swaying Cream Gift Tag */
+    .gift-tag {
+      position: absolute;
+      right: 2px;
+      bottom: 24px;
+      z-index: 5;
+      background: #fffaf0;
+      color: #821426;
+      padding: 4px 10px;
+      border-radius: 8px;
+      border: 1.5px solid #e8b048;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.3);
+      transform-origin: top left;
+      animation: tagSway 3.2s ease-in-out infinite;
+      transition: transform 0.6s ease, opacity 0.5s ease;
+    }
+    @keyframes tagSway {
+      0%, 100% { transform: rotate(-7deg); }
+      50% { transform: rotate(-2deg); }
+    }
+
+    .gift-box.opened .gift-lid {
+      transform: translateY(-86px) rotate(-14deg);
+      opacity: 0;
+    }
+    .gift-box.opened .gift-bow {
+      transform: translate(-50%, -98px) scale(0.7);
+      opacity: 0;
+    }
+    .gift-box.opened .gift-tag {
+      transform: translate(18px, 14px) rotate(14deg);
+      opacity: 0;
+    }
+
+    /* =========================================================
+       PAGE 2: CHEERFUL ANIMATED SANTA & SLEIGH
+    ========================================================== */
+    .santa-wave {
+      transform-origin: 118px 88px;
+      animation: santaWave 1.8s ease-in-out infinite;
+    }
+    @keyframes santaWave {
+      0%, 100% { transform: rotate(0deg); }
+      50% { transform: rotate(-18deg); }
+    }
+    .pom-bob {
+      animation: pomBob 2.2s ease-in-out infinite;
+    }
+    @keyframes pomBob {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .sky-sleigh {
+      animation: sleighGlide 18s linear infinite;
+    }
+    @keyframes sleighGlide {
+      0% { transform: translateX(-140px) translateY(6px); opacity: 0; }
+      10% { opacity: 0.7; }
+      90% { opacity: 0.7; }
+      100% { transform: translateX(460px) translateY(-10px); opacity: 0; }
+    }
+
+    .santa-gift-btn {
+      transition: transform 0.22s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+    }
+    .santa-gift-btn:active {
+      transform: scale(0.96);
+    }
+    .santa-gift-btn.active {
+      background: linear-gradient(135deg, rgba(255, 240, 195, 0.34), rgba(201, 42, 66, 0.28));
+      border-color: #fce7b2;
+      box-shadow: 0 0 22px rgba(245, 206, 120, 0.42);
+      transform: translateY(-2px);
+    }
+
+    /* =========================================================
+       PAGE 3: BIBLE VERSE READER
+    ========================================================== */
+    .verse-stage {
+      transition: opacity 0.32s ease, transform 0.32s ease;
+    }
+    .verse-stage.fading {
+      opacity: 0;
+      transform: translateY(6px);
+    }
+
+    /* =========================================================
+       PAGE 4: TWINKLING WISHING STARS
+    ========================================================== */
+    .wish-star-btn {
+      transition: transform 0.24s ease, background 0.3s ease, border-color 0.3s ease, box-shadow 0.3s ease;
+      animation: starPulse 3s ease-in-out infinite;
+    }
+    .wish-star-btn:nth-child(2n) { animation-delay: 0.6s; }
+    .wish-star-btn:nth-child(3n) { animation-delay: 1.2s; }
+    @keyframes starPulse {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-3px); }
+    }
+    .wish-star-btn.active {
+      animation: none;
+      background: linear-gradient(145deg, rgba(255, 236, 173, 0.38), rgba(232, 176, 72, 0.24));
+      border-color: #fff3c4;
+      box-shadow: 0 0 24px rgba(255, 218, 118, 0.55);
+      transform: scale(1.04);
+    }
+
+    /* =========================================================
+       PAGE 5: FLOATING "CLICK HERE 👇" TAG ABOVE FINALE BUTTON
+    ========================================================== */
+    .click-here-tag {
+      position: relative;
+      animation: tagBounce 1.5s ease-in-out infinite;
+      box-shadow: 0 6px 18px rgba(201, 42, 66, 0.45), 0 0 12px rgba(255, 224, 130, 0.4);
+      transition: opacity 0.35s ease, transform 0.35s ease;
+    }
+    .click-here-tag::after {
+      content: '';
+      position: absolute;
+      bottom: -6px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 0;
+      height: 0;
+      border-left: 6px solid transparent;
+      border-right: 6px solid transparent;
+      border-top: 7px solid #c92a42;
+    }
+    .click-here-tag.tag-hidden {
+      opacity: 0;
+      transform: translateY(-6px) scale(0.9);
+      pointer-events: none;
+      animation: none;
+    }
+    @keyframes tagBounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-6px); }
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col pb-24 selection:bg-champagne-300/30 selection:text-champagne-100">
+  <!-- =========================================================
+       DELICATE TWINKLING CHRISTMAS FAIRY LIGHTS ACROSS TOP
+  ========================================================== -->
+  <div class="top-fairy-lights" aria-hidden="true">
+    <svg viewBox="0 0 1200 48" preserveAspectRatio="none" class="w-full h-full">
+      <path
+        d="M0 8 Q150 32 300 10 T600 10 T900 10 T1200 10"
+        stroke="rgba(255, 232, 170, 0.45)"
+        stroke-width="2"
+        fill="none"
+      />
+      <circle cx="75" cy="18" r="5" fill="#ffd97d" class="top-bulb" />
+      <circle cx="165" cy="21" r="5" fill="#ff758f" class="top-bulb" />
+      <circle cx="255" cy="14" r="5" fill="#fff2b2" class="top-bulb" />
+      <circle cx="355" cy="18" r="5" fill="#7ae582" class="top-bulb" />
+      <circle cx="455" cy="22" r="5" fill="#ffd97d" class="top-bulb" />
+      <circle cx="555" cy="14" r="5" fill="#ff758f" class="top-bulb" />
+      <circle cx="655" cy="18" r="5" fill="#fff2b2" class="top-bulb" />
+      <circle cx="755" cy="22" r="5" fill="#ffd97d" class="top-bulb" />
+      <circle cx="855" cy="14" r="5" fill="#7ae582" class="top-bulb" />
+      <circle cx="955" cy="18" r="5" fill="#ff758f" class="top-bulb" />
+      <circle cx="1055" cy="22" r="5" fill="#fff2b2" class="top-bulb" />
+      <circle cx="1145" cy="15" r="5" fill="#ffd97d" class="top-bulb" />
+    </svg>
+  </div>
+
+  <!-- =========================================================
+       DREAMY BLURRED SNOW-COVERED CHRISTMAS COTTAGE BACKDROP
+  ========================================================== -->
+  <div class="cottage-backdrop" aria-hidden="true">
+    <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <defs>
+        <linearGradient id="festiveSky" x1="720" y1="0" x2="720" y2="900" gradientUnits="userSpaceOnUse">
+          <stop offset="0%" stop-color="#122449" />
+          <stop offset="46%" stop-color="#203d72" />
+          <stop offset="80%" stop-color="#31558c" />
+          <stop offset="100%" stop-color="#1e345c" />
+        </linearGradient>
+        <radialGradient id="auroraGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 180) rotate(90) scale(260 640)">
+          <stop stop-color="#ffe7a8" stop-opacity="0.32" />
+          <stop offset="0.55" stop-color="#8ecae6" stop-opacity="0.12" />
+          <stop offset="1" stop-color="#1d396b" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="moonGlow" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(1160 165) rotate(90) scale(210)">
+          <stop stop-color="#fff8de" stop-opacity="0.52" />
+          <stop offset="0.45" stop-color="#f7da94" stop-opacity="0.18" />
+          <stop offset="1" stop-color="#203d72" stop-opacity="0" />
+        </radialGradient>
+        <radialGradient id="cottageWarmAura" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(720 570) rotate(90) scale(280 450)">
+          <stop stop-color="#ffc65c" stop-opacity="0.52" />
+          <stop offset="0.55" stop-color="#f09d38" stop-opacity="0.18" />
+          <stop offset="1" stop-color="#203d72" stop-opacity="0" />
+        </radialGradient>
+        <linearGradient id="snowHill1" x1="720" y1="620" x2="720" y2="900" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#dbe9f7" stop-opacity="0.92" />
+          <stop offset="1" stop-color="#87a4c6" stop-opacity="0.94" />
+        </linearGradient>
+        <linearGradient id="snowHill2" x1="720" y1="675" x2="720" y2="900" gradientUnits="userSpaceOnUse">
+          <stop stop-color="#f2f8ff" stop-opacity="0.97" />
+          <stop offset="1" stop-color="#a6bed9" stop-opacity="0.96" />
+        </linearGradient>
+        <linearGradient id="windowAmber" x1="0" y1="0" x2="0" y2="1">
+          <stop offset="0%" stop-color="#fff8d1" />
+          <stop offset="55%" stop-color="#ffd066" />
+          <stop offset="100%" stop-color="#ec962c" />
+        </linearGradient>
+      </defs>
+
+      <!-- Sky, Soft Golden Aurora & Moon -->
+      <rect width="1440" height="900" fill="url(#festiveSky)" />
+      <ellipse cx="720" cy="180" rx="640" ry="260" fill="url(#auroraGlow)" />
+      <circle cx="1160" cy="165" r="210" fill="url(#moonGlow)" />
+      <circle cx="1160" cy="165" r="34" fill="#fff9e3" opacity="0.9" />
+
+      <!-- Distant Snowy Hills -->
+      <path d="M0 640 Q320 560 720 618 T1440 598 L1440 900 L0 900 Z" fill="#25426b" opacity="0.78" />
+
+      <!-- Warm Golden Glow Radiating From Cottage -->
+      <ellipse cx="720" cy="575" rx="440" ry="255" fill="url(#cottageWarmAura)" class="window-glow" />
+
+      <!-- Snow-Dusted Pine Trees (Left) -->
+      <g opacity="0.95">
+        <polygon points="180,375 105,645 255,645" fill="#18394a" />
+        <polygon points="180,375 135,510 225,510" fill="#eef6ff" opacity="0.38" />
+        <polygon points="300,330 210,655 390,655" fill="#1d4455" />
+        <polygon points="300,330 250,480 350,480" fill="#f3f9ff" opacity="0.42" />
+        <polygon points="425,410 355,660 495,660" fill="#173445" />
+      </g>
+
+      <!-- Snow-Dusted Pine Trees (Right) -->
+      <g opacity="0.95">
+        <polygon points="1030,405 960,655 1100,655" fill="#173445" />
+        <polygon points="1145,325 1055,655 1235,655" fill="#1d4455" />
+        <polygon points="1145,325 1095,480 1195,480" fill="#f3f9ff" opacity="0.42" />
+        <polygon points="1275,385 1195,655 1355,655" fill="#18394a" />
+      </g>
+
+      <!-- Rolling Snow Ground -->
+      <path d="M0 675 Q360 620 740 665 T1440 650 L1440 900 L0 900 Z" fill="url(#snowHill1)" />
+      <path d="M0 735 Q440 675 880 730 T1440 715 L1440 900 L0 900 Z" fill="url(#snowHill2)" />
+
+      <!-- Soft Chimney Smoke -->
+      <circle cx="848" cy="340" r="22" fill="#eef5ff" class="smoke-puff" />
+      <circle cx="856" cy="318" r="28" fill="#eef5ff" class="smoke-puff-2" />
+      <circle cx="868" cy="296" r="34" fill="#eef5ff" class="smoke-puff-3" />
+
+      <!-- Cozy Snow-Covered Christmas Cottage -->
+      <g>
+        <!-- Chimney -->
+        <rect x="822" y="360" width="44" height="96" rx="4" fill="#523338" />
+        <rect x="816" y="354" width="56" height="14" rx="6" fill="#f5faff" />
+
+        <!-- Cottage Walls -->
+        <rect x="530" y="485" width="380" height="200" rx="8" fill="#59383c" />
+        <rect x="530" y="485" width="380" height="12" fill="#3a2327" />
+
+        <!-- Steep Snowy Roof -->
+        <polygon points="720,355 485,500 955,500" fill="#3b262d" />
+        <path d="M720 348 L478 498 C508 510 538 506 565 496 L720 398 L875 496 C902 506 932 510 962 498 Z" fill="#f7fbff" />
+
+        <!-- Twinkling Colorful & Golden Roof Fairy Lights -->
+        <g class="window-glow">
+          <circle cx="515" cy="500" r="5.5" fill="#ffd97d" class="roof-bulb" />
+          <circle cx="555" cy="502" r="5.5" fill="#ff758f" class="roof-bulb" />
+          <circle cx="595" cy="502" r="5.5" fill="#ffe9a8" class="roof-bulb" />
+          <circle cx="635" cy="502" r="5.5" fill="#7ae582" class="roof-bulb" />
+          <circle cx="675" cy="502" r="5.5" fill="#ffd97d" class="roof-bulb" />
+          <circle cx="720" cy="502" r="6" fill="#ff758f" class="roof-bulb" />
+          <circle cx="765" cy="502" r="5.5" fill="#ffe9a8" class="roof-bulb" />
+          <circle cx="805" cy="502" r="5.5" fill="#7ae582" class="roof-bulb" />
+          <circle cx="845" cy="502" r="5.5" fill="#ffd97d" class="roof-bulb" />
+          <circle cx="885" cy="502" r="5.5" fill="#ff758f" class="roof-bulb" />
+          <circle cx="925" cy="500" r="5.5" fill="#ffe9a8" class="roof-bulb" />
+        </g>
+
+        <!-- Glowing Attic Window -->
+        <g class="window-glow">
+          <circle cx="720" cy="442" r="24" fill="url(#windowAmber)" />
+          <line x1="720" y1="418" x2="720" y2="466" stroke="#59383c" stroke-width="4" />
+          <line x1="696" y1="442" x2="744" y2="442" stroke="#59383c" stroke-width="4" />
+        </g>
+
+        <!-- Glowing Left Window -->
+        <g class="window-glow">
+          <rect x="568" y="542" width="76" height="74" rx="8" fill="url(#windowAmber)" />
+          <line x1="606" y1="542" x2="606" y2="616" stroke="#59383c" stroke-width="5" />
+          <line x1="568" y1="579" x2="644" y2="579" stroke="#59383c" stroke-width="5" />
+          <rect x="562" y="614" width="88" height="10" rx="5" fill="#f5faff" />
+        </g>
+
+        <!-- Glowing Right Window -->
+        <g class="window-glow">
+          <rect x="796" y="542" width="76" height="74" rx="8" fill="url(#windowAmber)" />
+          <line x1="834" y1="542" x2="834" y2="616" stroke="#59383c" stroke-width="5" />
+          <line x1="796" y1="579" x2="872" y2="579" stroke="#59383c" stroke-width="5" />
+          <rect x="790" y="614" width="88" height="10" rx="5" fill="#f5faff" />
+        </g>
+
+        <!-- Cozy Front Door with Wreath & Porch Light -->
+        <rect x="688" y="566" width="64" height="119" rx="30" fill="#7a2430" />
+        <circle cx="720" cy="608" r="14" stroke="#2d8a61" stroke-width="6" fill="none" />
+        <circle cx="720" cy="622" r="3.5" fill="#ff4d6d" />
+        <circle cx="720" cy="548" r="7" fill="#ffe699" class="window-glow" />
+
+        <!-- Warm Light Spill onto Snow -->
+        <ellipse cx="606" cy="705" rx="76" ry="20" fill="#ffd166" opacity="0.34" class="window-glow" />
+        <ellipse cx="834" cy="705" rx="76" ry="20" fill="#ffd166" opacity="0.34" class="window-glow" />
+        <ellipse cx="720" cy="712" rx="62" ry="18" fill="#ffd166" opacity="0.26" class="window-glow" />
+      </g>
+    </svg>
+  </div>
+
+  <!-- Bright Warm Ambient Overlay -->
+  <div class="ambient-overlay" aria-hidden="true"></div>
+
+  <!-- Multi-Layered Snowfall, Warm Bokeh, Confetti & Fireflies Canvas -->
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+
+  <!-- =========================================================
+       MAIN 5-PAGE MOBILE-FIRST CONTAINER
+  ========================================================== -->
+  <main class="relative z-10 flex-1 w-full max-w-xl mx-auto px-4 sm:px-6 pt-14 sm:pt-16 pb-8 flex flex-col justify-center">
+
+    <!-- =========================================================
+         PAGE 1: OPEN YOUR CHRISTMAS PRESENT (SUPER ENHANCED!)
+    ========================================================== -->
+    <section id="page-1" class="page-section active visible">
+      <div class="festive-glass rounded-3xl p-6 sm:p-10 text-center relative overflow-hidden">
+        <div class="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-72 h-72 rounded-full bg-champagne-300/20 blur-3xl"></div>
+
+        <div class="relative z-10 py-2">
+          <!-- Festive Glowing Header Badge -->
+          <div class="inline-flex items-center gap-1.5 px-4 py-1.5 rounded-full bg-cranberry-600/75 border border-champagne-300/60 text-champagne-100 text-xs sm:text-sm font-semibold tracking-wide shadow-md mb-4">
+            <span>✨ Merry Christmas, Anjali ✨</span>
+          </div>
+
+          <h1 class="font-script text-5xl sm:text-6xl text-champagne-100 warm-title-glow leading-tight mb-2">
+            A Christmas Surprise
+          </h1>
+
+          <p class="text-sm sm:text-base text-champagne-100/90 max-w-md mx-auto leading-relaxed mb-6">
+            A little box of Christmas magic, smiles, and warm wishes — just for you.
+          </p>
+
+          <!-- Rich 3D-Styled Christmas Present Box with Orbiting Sparkles -->
+          <div class="gift-stage my-3">
+            <div class="gift-halo"></div>
+            <span class="orbit-sparkle orbit-1">✦</span>
+            <span class="orbit-sparkle orbit-2">✨</span>
+            <span class="orbit-sparkle orbit-3">★</span>
+            <span class="orbit-sparkle orbit-4">✦</span>
+
+            <div
+              id="giftBoxTrigger"
+              role="button"
+              tabindex="0"
+              aria-label="Tap the gift to open"
+              class="gift-box"
+            >
+              <div class="gift-bow">
+                <div class="gift-bow-left"></div>
+                <div class="gift-bow-right"></div>
+                <div class="gift-bow-knot"></div>
+              </div>
+              <div class="gift-lid"></div>
+              <div class="gift-base">
+                <div class="gift-ribbon-v"></div>
+                <div class="gift-ribbon-h"></div>
+              </div>
+              <div class="gift-tag font-sans text-xs font-bold leading-none">
+                For Anjali ❤️
+              </div>
+            </div>
+          </div>
+
+          <!-- Pulsing Prompt Button -->
+          <button
+            id="openGiftBtn"
+            type="button"
+            class="btn-gold rounded-full px-8 py-3.5 mt-4 font-bold text-sm sm:text-base inline-flex items-center gap-2 cursor-pointer animate-pulse"
+          >
+            <span>Tap the gift to open 🎁</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 2: SANTA'S SPECIAL DELIVERY & HEAVEN'S LOVE
+    ========================================================== -->
+    <section id="page-2" class="page-section">
+      <div class="festive-glass rounded-3xl p-5 sm:p-8 text-center relative overflow-hidden">
+        <!-- Subtle Tiny Santa Sleigh & Reindeer Gliding Across Top -->
+        <div class="pointer-events-none absolute top-3 left-0 right-0 h-8 overflow-hidden opacity-60" aria-hidden="true">
+          <div class="sky-sleigh inline-flex items-center gap-1 text-champagne-200 text-xs">
+            <span>🦌</span><span>🛷</span><span>✨</span>
+          </div>
+        </div>
+
+        <div class="relative z-10">
+          <!-- Adorable Cheerful Custom-Drawn Animated SVG Santa Claus -->
+          <div class="w-28 h-28 mx-auto mb-2">
+            <svg viewBox="0 0 160 150" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full h-full drop-shadow-lg">
+              <!-- Glowing Sack of Blessings -->
+              <ellipse cx="36" cy="112" rx="24" ry="26" fill="#d99930" />
+              <ellipse cx="36" cy="112" rx="20" ry="22" fill="#f5ce78" opacity="0.45" />
+              <path d="M24 90 Q36 82 48 90" stroke="#a81e34" stroke-width="5" stroke-linecap="round" />
+              <text x="27" y="118" fill="#821426" font-size="16">✨</text>
+
+              <!-- Santa Body -->
+              <path d="M52 142 C52 104 108 104 108 142 Z" fill="#c92a42" />
+              <rect x="54" y="122" width="52" height="10" rx="3" fill="#2b1b1e" />
+              <rect x="74" y="120" width="12" height="14" rx="2" fill="#f5ce78" />
+
+              <!-- Waving Right Arm -->
+              <g class="santa-wave">
+                <path d="M104 114 Q124 98 130 78" stroke="#c92a42" stroke-width="14" stroke-linecap="round" />
+                <circle cx="131" cy="76" r="8" fill="#fffaf0" />
+              </g>
+
+              <!-- Santa Head & Rosy Cheeks -->
+              <circle cx="80" cy="72" r="26" fill="#ffd7ba" />
+              <circle cx="68" cy="76" r="5" fill="#ff8fa3" opacity="0.65" />
+              <circle cx="92" cy="76" r="5" fill="#ff8fa3" opacity="0.65" />
+              <!-- Happy Eyes -->
+              <circle cx="71" cy="68" r="2.8" fill="#2b1b1e" />
+              <circle cx="89" cy="68" r="2.8" fill="#2b1b1e" />
+              <!-- Nose -->
+              <circle cx="80" cy="74" r="4" fill="#ff758f" />
+
+              <!-- Fluffy White Beard & Smile -->
+              <path d="M55 76 C55 106 105 106 105 76 C96 86 64 86 55 76 Z" fill="#ffffff" />
+              <path d="M73 83 Q80 90 87 83" stroke="#a81e34" stroke-width="2.6" stroke-linecap="round" fill="none" />
+
+              <!-- Red Santa Hat with Bobbing Pom-Pom -->
+              <path d="M53 56 C56 26 98 22 114 48 L104 58 Z" fill="#c92a42" />
+              <rect x="50" y="50" width="60" height="12" rx="6" fill="#ffffff" />
+              <circle cx="116" cy="50" r="8" fill="#ffffff" class="pom-bob" />
+            </svg>
+          </div>
+
+          <h2 class="font-serif text-2xl sm:text-3xl font-bold text-champagne-100 warm-title-glow mb-2">
+            Santa's Special Delivery 🎅
+          </h2>
+
+          <p class="text-sm sm:text-base text-white/95 leading-relaxed max-w-md mx-auto mb-5">
+            Jesus loves you so much, bache, and wants to bless you from heaven with endless happiness and peace. Never forget how truly special you are — you are so sweet, so blessed, and so strong.
+          </p>
+
+          <!-- CRITICAL MOBILE FIX: REVEAL CARD IS ABOVE THE BUTTONS -->
+          <div
+            id="santaRevealBox"
+            class="reveal-box-glow rounded-2xl px-4 py-4 mb-4 min-h-[76px] flex items-center justify-center"
+          >
+            <p id="santaRevealText" class="font-serif italic text-base sm:text-lg text-champagne-50 leading-snug">
+              Tap a gift from Santa's sack below to open your blessing 🎅✨
+            </p>
+          </div>
+
+          <!-- Compact 2x2 Grid of 4 Cheerful Wrapped Mini-Gifts -->
+          <div class="grid grid-cols-2 gap-3 max-w-md mx-auto">
+            <button
+              type="button"
+              onclick="openSantaGift(this)"
+              data-msg="You have the kindest, sweetest heart, bache — anyone who knows you is truly lucky to have you around! 🎁💖"
+              class="santa-gift-btn rounded-2xl px-3 py-3.5 bg-white/15 border border-champagne-300/40 hover:border-champagne-200 text-white font-semibold text-sm sm:text-base cursor-pointer"
+            >
+              So Sweet 🎁
+            </button>
+
+            <button
+              type="button"
+              onclick="openSantaGift(this)"
+              data-msg="Heaven is always showering you with quiet miracles, happy surprises, and endless blessings! ✨🌟"
+              class="santa-gift-btn rounded-2xl px-3 py-3.5 bg-white/15 border border-champagne-300/40 hover:border-champagne-200 text-white font-semibold text-sm sm:text-base cursor-pointer"
+            >
+              So Blessed ✨
+            </button>
+
+            <button
+              type="button"
+              onclick="openSantaGift(this)"
+              data-msg="You handle everything with so much grace and courage — you are way stronger than you even realize! 🌟💪"
+              class="santa-gift-btn rounded-2xl px-3 py-3.5 bg-white/15 border border-champagne-300/40 hover:border-champagne-200 text-white font-semibold text-sm sm:text-base cursor-pointer"
+            >
+              So Strong 🌟
+            </button>
+
+            <button
+              type="button"
+              onclick="openSantaGift(this)"
+              data-msg="You are cherished, prayed for, and deeply loved — today, this Christmas, and every single day ahead! ❤️🎄"
+              class="santa-gift-btn rounded-2xl px-3 py-3.5 bg-white/15 border border-champagne-300/40 hover:border-champagne-200 text-white font-semibold text-sm sm:text-base cursor-pointer"
+            >
+              So Loved ❤️
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 3: SOFT & UPLIFTING BIBLE VERSES
+    ========================================================== -->
+    <section id="page-3" class="page-section">
+      <div class="festive-glass rounded-3xl p-6 sm:p-9 text-center relative overflow-hidden">
+        <div class="relative z-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-champagne-100 warm-title-glow mb-2">
+            Gentle Words for Your Heart ✨
+          </h2>
+          <p class="text-sm sm:text-base text-champagne-100/90 mb-6">
+            Timeless blessings of light, strength, and peace for you.
+          </p>
+
+          <!-- Luminous Warm-Gold & Frosted-Glass Verse Card -->
+          <div class="reveal-box-glow rounded-3xl p-6 sm:p-8 min-h-[235px] flex flex-col justify-between">
+            <div id="verseStage" class="verse-stage flex-1 flex flex-col items-center justify-center">
+              <span class="font-serif text-4xl text-champagne-300 leading-none mb-2">“</span>
+              <p id="verseText" class="font-serif italic text-xl sm:text-2xl text-white leading-relaxed mb-5">
+                She is clothed with strength and dignity, and she laughs without fear of the future.
+              </p>
+              <!-- Bible Verse Reference Clearly at the Bottom -->
+              <div class="pt-3 border-t border-champagne-200/40 w-44 mx-auto">
+                <p id="verseRef" class="text-xs sm:text-sm uppercase tracking-[0.2em] text-champagne-200 font-bold">
+                  Proverbs 31:25
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Easy-to-Tap Previous / Next Pill Buttons & Golden Dots -->
+          <div class="flex items-center justify-center gap-4 mt-6">
+            <button
+              type="button"
+              onclick="changeVerse(-1)"
+              class="px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 border border-champagne-300/45 text-champagne-100 text-xs sm:text-sm font-semibold transition cursor-pointer"
+            >
+              ← Prev
+            </button>
+
+            <div id="verseDots" class="flex items-center gap-2"></div>
+
+            <button
+              type="button"
+              onclick="changeVerse(1)"
+              class="px-4 py-2 rounded-full bg-white/15 hover:bg-white/25 border border-champagne-300/45 text-champagne-100 text-xs sm:text-sm font-semibold transition cursor-pointer"
+            >
+              Next →
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 4: WISHING STARS & CHRISTMAS JOY
+    ========================================================== -->
+    <section id="page-4" class="page-section">
+      <div class="festive-glass rounded-3xl p-5 sm:p-8 text-center relative overflow-hidden">
+        <div class="relative z-10">
+          <h2 class="font-serif text-2xl sm:text-4xl font-bold text-champagne-100 warm-title-glow mb-1.5">
+            Your Christmas Wishing Stars 🌟
+          </h2>
+          <p class="text-sm sm:text-base text-champagne-100/90 max-w-md mx-auto mb-5">
+            Tap any glowing star to catch a happy wish and let your mind feel light and bright.
+          </p>
+
+          <!-- CRITICAL MOBILE FIX: WISH MESSAGE DISPLAY BOX ABOVE THE STARS -->
+          <div
+            id="starRevealBox"
+            class="reveal-box-glow rounded-2xl px-4 py-4 mb-5 min-h-[82px] flex items-center justify-center gap-2.5"
+          >
+            <span class="text-xl shrink-0">🌟</span>
+            <p id="starRevealText" class="font-serif italic text-base sm:text-lg text-champagne-50 leading-snug">
+              Tap any sparkling star below to catch a bright Christmas wish!
+            </p>
+          </div>
+
+          <!-- Compact 3x2 Grid of 6 Sparkling Golden Interactive Christmas Stars -->
+          <div class="grid grid-cols-3 gap-3 max-w-md mx-auto mb-6">
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="Wishing you bright, sunny mornings that start with a big smile and good energy! ☀️✨"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">⭐</span>
+              <span class="text-xs font-semibold text-champagne-100">Bright Days</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="May unexpected good news and sweet little surprises keep finding their way to you! 🎉💛"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">🌟</span>
+              <span class="text-xs font-semibold text-champagne-100">Good News</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="Wishing you endless laughter, happy moments, and a heart that feels totally carefree! 😊✨"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">⭐</span>
+              <span class="text-xs font-semibold text-champagne-100">Big Smiles</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="May every night bring you cozy, peaceful sleep and the sweetest dreams, bache! 🌙💛"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">🌟</span>
+              <span class="text-xs font-semibold text-champagne-100">Sweet Rest</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="So many proud, shiny moments are waiting for you ahead — keep glowing just the way you are! 🏆✨"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">⭐</span>
+              <span class="text-xs font-semibold text-champagne-100">Proud Wins</span>
+            </button>
+
+            <button
+              type="button"
+              onclick="catchStarWish(this)"
+              data-wish="Wishing you a super light, happy mind and a Christmas season full of pure magic! 🎄💫"
+              class="wish-star-btn rounded-2xl py-3.5 px-2 bg-white/15 border border-champagne-300/45 hover:border-champagne-200 flex flex-col items-center gap-1 cursor-pointer"
+            >
+              <span class="text-2xl">🌟</span>
+              <span class="text-xs font-semibold text-champagne-100">Pure Joy</span>
+            </button>
+          </div>
+
+          <!-- Fun, Light-Hearted Shower of Joy Button -->
+          <button
+            type="button"
+            onclick="triggerShowerOfJoy()"
+            class="btn-gold rounded-full px-7 py-3 font-bold text-sm sm:text-base inline-flex items-center gap-2 cursor-pointer"
+          >
+            <span>Shower of Joy ✨</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         PAGE 5: FOREVER GRATEFUL FOR YOU, BETA JII
+    ========================================================== -->
+    <section id="page-5" class="page-section">
+      <div class="festive-glass rounded-3xl p-6 sm:p-9 text-center relative overflow-hidden">
+        <div class="pointer-events-none absolute -top-20 left-1/2 -translate-x-1/2 w-80 h-60 rounded-full bg-champagne-300/25 blur-3xl"></div>
+
+        <div class="relative z-10">
+          <h2 class="font-serif text-3xl sm:text-4xl font-bold text-champagne-100 warm-title-glow mb-5">
+            Forever Grateful for You, Beta Jii ❤️
+          </h2>
+
+          <!-- Warm Cozy Keepsake Letter Card -->
+          <article class="reveal-box-glow rounded-2xl p-5 sm:p-7 text-left space-y-3.5 text-white/95 text-sm sm:text-base leading-relaxed mb-6">
+            <p>
+              I am so blessed to have a friend like you, and a buddy like you in my life. Honestly, I am so blessed that I don't want anyone other than you in my life as a friend.
+            </p>
+            <p>
+              There is no one who can ever replace you — not today, not ever. No matter where life takes us, you will always have me right beside you, cheering for you and praying for your happiness.
+            </p>
+            <p>
+              May Lord Father bless you a lot, beta jii, today and always.
+            </p>
+            <p class="pt-2 font-serif italic text-right text-champagne-200 text-base sm:text-lg">
+              — Always yours, Abhishek
+            </p>
+          </article>
+
+          <!-- Interactive Finale Button with Floating "Click Here 👇" Tag -->
+          <div class="relative inline-flex flex-col items-center mt-2">
+            <span
+              id="clickHereTag"
+              class="click-here-tag mb-2.5 px-3.5 py-1 rounded-full bg-cranberry-500 border border-champagne-200/90 text-champagne-50 text-xs sm:text-sm font-bold tracking-wide select-none"
+            >
+              Click Here 👇
+            </span>
+
+            <button
+              id="warmthBtn"
+              type="button"
+              onclick="sendChristmasWarmth()"
+              class="btn-gold rounded-full px-8 py-3.5 font-bold text-sm sm:text-base inline-flex items-center gap-2 cursor-pointer"
+            >
+              <span>Send Christmas Warmth ✨</span>
+            </button>
+          </div>
+
+          <!-- Glowing Celebratory Ribbon -->
+          <div
+            id="finaleRibbon"
+            class="hidden mt-5 py-3 px-6 rounded-2xl bg-cranberry-600/85 border border-champagne-300/75 shadow-lg inline-block pop-in"
+          >
+            <p class="font-serif text-xl sm:text-2xl font-bold text-champagne-100 warm-title-glow">
+              Merry Christmas, Beta Jii ❤️🎄✨
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =========================================================
+       HIDDEN YOUTUBE BACKGROUND AUDIO (NO BUTTONS, NO CONTROLS)
+  ========================================================== -->
+  <div
+    id="ytAudioWrap"
+    aria-hidden="true"
+    style="position: fixed; bottom: 0; right: 0; width: 200px; height: 200px; opacity: 0.001; pointer-events: none; z-index: -1; overflow: hidden;"
+  >
+    <div id="ytPlayer"></div>
+  </div>
+
+  <!-- YouTube IFrame Player API -->
+  <script src="https://www.youtube.com/iframe_api"></script>
+
+  <!-- =========================================================
+       JAVASCRIPT — INTERACTIONS, YOUTUBE AUDIO & SNOW CANVAS
+  ========================================================== -->
+  <script>
+    /* ---------------------------------------------------------
+       0. HIDDEN AUTO-PLAYING YOUTUBE BACKGROUND MUSIC
+    --------------------------------------------------------- */
+    let ytPlayer = null;
+    let ytReady = false;
+    let pendingPlay = false;
+
+    function unlockAndPlayYouTubeAudio() {
+      if (!ytReady || !ytPlayer) {
+        pendingPlay = true;
+        return;
+      }
+      try {
+        if (typeof YT !== 'undefined' && ytPlayer.getPlayerState() !== YT.PlayerState.PLAYING) {
+          ytPlayer.unMute();
+          ytPlayer.setVolume(85);
+          ytPlayer.playVideo();
+        }
+      } catch (e) {
+        // Ignore transient player errors
+      }
+    }
+
+    function onYouTubeIframeAPIReady() {
+      const playerVars = {
+        autoplay: 1,
+        controls: 0,
+        disablekb: 1,
+        fs: 0,
+        iv_load_policy: 3,
+        loop: 1,
+        modestbranding: 1,
+        playsinline: 1,
+        rel: 0,
+        playlist: 'g-OF7KGyDis',
+        enablejsapi: 1,
+      };
+
+      if (window.location.protocol.startsWith('http')) {
+        playerVars.origin = window.location.origin;
+      }
+
+      ytPlayer = new YT.Player('ytPlayer', {
+        height: '200',
+        width: '200',
+        videoId: 'g-OF7KGyDis',
+        playerVars,
+        events: {
+          onReady: function (event) {
+            ytReady = true;
+            try {
+              event.target.setVolume(85);
+              event.target.unMute();
+              event.target.playVideo();
+            } catch (e) {
+              // Browser may require first user interaction
+            }
+            if (pendingPlay) {
+              pendingPlay = false;
+              unlockAndPlayYouTubeAudio();
+            }
+          },
+          onStateChange: function (event) {
+            if (typeof YT !== 'undefined' && event.data === YT.PlayerState.ENDED) {
+              event.target.playVideo();
+            }
+          },
+        },
+      });
+    }
+
+    // One-time global unlock listeners for mobile/desktop autoplay policies
+    ['click', 'touchstart', 'pointerdown', 'keydown'].forEach((evt) => {
+      window.addEventListener(evt, unlockAndPlayYouTubeAudio, { once: true, passive: true });
+    });
+
+    /* ---------------------------------------------------------
+       1. PAGE NAVIGATION & INSTANT SCROLL-TO-TOP
+    --------------------------------------------------------- */
+    let currentPage = 1;
+    const totalPages = 5;
+    let giftOpened = false;
+
+    function goToPage(pageNum) {
+      if (pageNum < 1 || pageNum > totalPages || pageNum === currentPage) return;
+
+      const oldSection = document.getElementById(`page-${currentPage}`);
+      const newSection = document.getElementById(`page-${pageNum}`);
+
+      if (oldSection) {
+        oldSection.classList.remove('visible');
+        setTimeout(() => {
+          oldSection.classList.remove('active');
+          if (newSection) {
+            newSection.classList.add('active');
+            void newSection.offsetWidth;
+            newSection.classList.add('visible');
+          }
+        }, 200);
+      }
+
+      currentPage = pageNum;
+      updateNav();
+      window.scrollTo({ top: 0, behavior: 'instant' });
+    }
+
+    function updateNav() {
+      const nav = document.getElementById('bottomNav');
+      if (giftOpened && currentPage >= 2) {
+        nav.classList.remove('nav-hidden');
+      } else if (currentPage === 1 && !giftOpened) {
+        nav.classList.add('nav-hidden');
+      }
+
+      document.querySelectorAll('.nav-dot').forEach((dot) => {
+        const p = Number(dot.getAttribute('data-page'));
+        if (p === currentPage) {
+          dot.classList.add('bg-champagne-300', 'w-6');
+          dot.classList.remove('bg-white/35', 'w-2.5');
+        } else {
+          dot.classList.remove('bg-champagne-300', 'w-6');
+          dot.classList.add('bg-white/35', 'w-2.5');
+        }
+      });
+
+      document.getElementById('navBackBtn').disabled = currentPage === 1;
+      document.getElementById('navNextBtn').disabled = currentPage === totalPages;
+    }
+
+    document.querySelectorAll('.nav-dot').forEach((dot) => {
+      dot.addEventListener('click', () => goToPage(Number(dot.getAttribute('data-page'))));
+    });
+
+    /* ---------------------------------------------------------
+       2. PAGE 1: OPEN CHRISTMAS PRESENT -> TRANSITION TO PAGE 2
+    --------------------------------------------------------- */
+    function openGift() {
+      unlockAndPlayYouTubeAudio();
+
+      if (giftOpened) {
+        goToPage(2);
+        return;
+      }
+      giftOpened = true;
+
+      const box = document.getElementById('giftBoxTrigger');
+      box.classList.add('opened');
+
+      const rect = box.getBoundingClientRect();
+      spawnFestiveBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 70);
+
+      setTimeout(() => {
+        goToPage(2);
+      }, 780);
+    }
+
+    document.getElementById('openGiftBtn').addEventListener('click', openGift);
+    document.getElementById('giftBoxTrigger').addEventListener('click', openGift);
+    document.getElementById('giftBoxTrigger').addEventListener('keydown', (e) => {
+      if (e.key === 'Enter' || e.key === ' ') {
+        e.preventDefault();
+        openGift();
+      }
+    });
+
+    /* ---------------------------------------------------------
+       3. PAGE 2: SANTA'S BLESSING GIFTS (REVEALS ABOVE!)
+    --------------------------------------------------------- */
+    function openSantaGift(btn) {
+      document.querySelectorAll('.santa-gift-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const box = document.getElementById('santaRevealBox');
+      const textEl = document.getElementById('santaRevealText');
+      textEl.textContent = btn.getAttribute('data-msg');
+
+      box.classList.remove('pop-in');
+      void box.offsetWidth;
+      box.classList.add('pop-in');
+
+      const rect = btn.getBoundingClientRect();
+      spawnFestiveBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 22);
+    }
+
+    /* ---------------------------------------------------------
+       4. PAGE 3: UNIVERSALLY UPLIFTING BIBLE VERSE READER
+    --------------------------------------------------------- */
+    const bibleVerses = [
+      {
+        text: 'She is clothed with strength and dignity, and she laughs without fear of the future.',
+        ref: 'Proverbs 31:25',
+      },
+      {
+        text: 'May the Lord bless you and protect you; may He smile on you and give you peace.',
+        ref: 'Numbers 6:24–26',
+      },
+      {
+        text: 'God is within her, she will not fall; God will help her at break of day.',
+        ref: 'Psalm 46:5',
+      },
+      {
+        text: 'For I know the plans I have for you — plans to prosper you, plans to give you hope and a bright future.',
+        ref: 'Jeremiah 29:11',
+      },
+      {
+        text: 'The light shines in the darkness, and the darkness can never put it out.',
+        ref: 'John 1:5',
+      },
+    ];
+
+    let currentVerseIndex = 0;
+
+    function renderVerseDots() {
+      const container = document.getElementById('verseDots');
+      container.innerHTML = '';
+      bibleVerses.forEach((_, idx) => {
+        const dot = document.createElement('button');
+        dot.type = 'button';
+        dot.setAttribute('aria-label', `Verse ${idx + 1}`);
+        dot.className =
+          idx === currentVerseIndex
+            ? 'h-2.5 w-6 rounded-full bg-champagne-300 transition-all cursor-pointer'
+            : 'h-2.5 w-2.5 rounded-full bg-white/35 hover:bg-white/65 transition-all cursor-pointer';
+        dot.addEventListener('click', () => showVerse(idx));
+        container.appendChild(dot);
+      });
+    }
+
+    function showVerse(index) {
+      const stage = document.getElementById('verseStage');
+      stage.classList.add('fading');
+
+      setTimeout(() => {
+        currentVerseIndex = (index + bibleVerses.length) % bibleVerses.length;
+        document.getElementById('verseText').textContent = bibleVerses[currentVerseIndex].text;
+        document.getElementById('verseRef').textContent = bibleVerses[currentVerseIndex].ref;
+        renderVerseDots();
+        stage.classList.remove('fading');
+      }, 220);
+    }
+
+    function changeVerse(delta) {
+      showVerse(currentVerseIndex + delta);
+    }
+
+    /* ---------------------------------------------------------
+       5. PAGE 4: WISHING STARS (REVEALS ABOVE!) & SHOWER OF JOY
+    --------------------------------------------------------- */
+    function catchStarWish(btn) {
+      document.querySelectorAll('.wish-star-btn').forEach((b) => b.classList.remove('active'));
+      btn.classList.add('active');
+
+      const box = document.getElementById('starRevealBox');
+      const textEl = document.getElementById('starRevealText');
+      textEl.textContent = btn.getAttribute('data-wish');
+
+      box.classList.remove('pop-in');
+      void box.offsetWidth;
+      box.classList.add('pop-in');
+
+      const rect = btn.getBoundingClientRect();
+      spawnFestiveBurst(rect.left + rect.width / 2, rect.top + rect.height / 2, 26);
+    }
+
+    function triggerShowerOfJoy() {
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      spawnFestiveBurst(w * 0.25, h * 0.35, 36);
+      setTimeout(() => spawnFestiveBurst(w * 0.75, h * 0.3, 36), 180);
+      setTimeout(() => spawnFestiveBurst(w * 0.5, h * 0.45, 44), 340);
+    }
+
+    /* ---------------------------------------------------------
+       6. PAGE 5: SEND CHRISTMAS WARMTH FINALE
+    --------------------------------------------------------- */
+    let extraWarmthActive = false;
+
+    function sendChristmasWarmth() {
+      document.body.classList.add('extra-warm');
+      document.getElementById('finaleRibbon').classList.remove('hidden');
+      document.getElementById('warmthBtn').textContent = 'Warmth Sent ✨';
+
+      const clickTag = document.getElementById('clickHereTag');
+      if (clickTag) {
+        clickTag.classList.add('tag-hidden');
+      }
+
+      if (!extraWarmthActive) {
+        extraWarmthActive = true;
+        spawnFireflies(40);
+      }
+
+      const w = window.innerWidth;
+      const h = window.innerHeight;
+      spawnFestiveBurst(w * 0.5, h * 0.42, 52);
+      setTimeout(() => spawnFestiveBurst(w * 0.25, h * 0.35, 34), 220);
+      setTimeout(() => spawnFestiveBurst(w * 0.75, h * 0.35, 34), 420);
+    }
+
+    /* ---------------------------------------------------------
+       7. MULTI-LAYERED SNOWFALL, WARM BOKEH, SPARKLES & FIREFLIES
+    --------------------------------------------------------- */
+    const canvas = document.getElementById('snowCanvas');
+    const ctx = canvas.getContext('2d');
+    let width = 0;
+    let height = 0;
+
+    const snowLayers = [];
+    const bokehOrbs = [];
+    const sparkles = [];
+    const fireflies = [];
+
+    function resizeCanvas() {
+      width = canvas.width = window.innerWidth;
+      height = canvas.height = window.innerHeight;
+    }
+
+    function initWinterParticles() {
+      snowLayers.length = 0;
+      bokehOrbs.length = 0;
+
+      const layers = [
+        { count: Math.min(48, Math.floor(width / 22)), rMin: 0.9, rMax: 1.8, vyMin: 0.3, vyMax: 0.6, alpha: 0.48 },
+        { count: Math.min(42, Math.floor(width / 24)), rMin: 1.9, rMax: 3.2, vyMin: 0.6, vyMax: 1.15, alpha: 0.75 },
+        { count: Math.min(16, Math.floor(width / 55)), rMin: 4.0, rMax: 6.5, vyMin: 0.95, vyMax: 1.55, alpha: 0.32 },
+      ];
+
+      layers.forEach((cfg) => {
+        for (let i = 0; i < cfg.count; i++) {
+          snowLayers.push({
+            x: Math.random() * width,
+            y: Math.random() * height,
+            r: Math.random() * (cfg.rMax - cfg.rMin) + cfg.rMin,
+            vy: Math.random() * (cfg.vyMax - cfg.vyMin) + cfg.vyMin,
+            drift: Math.random() * 0.45 - 0.225,
+            phase: Math.random() * Math.PI * 2,
+            alpha: cfg.alpha,
+          });
+        }
+      });
+
+      const orbCount = Math.min(14, Math.floor(width / 90));
+      for (let i = 0; i < orbCount; i++) {
+        bokehOrbs.push({
+          x: Math.random() * width,
+          y: Math.random() * height,
+          r: Math.random() * 24 + 14,
+          vx: (Math.random() - 0.5) * 0.2,
+          vy: -Math.random() * 0.22 - 0.05,
+          alpha: Math.random() * 0.14 + 0.06,
+        });
+      }
+    }
+
+    function spawnFestiveBurst(x, y, count = 30) {
+      const colors = ['#fff9db', '#fce7b2', '#f5ce78', '#ff758f', '#7ae582', '#ffffff'];
+      for (let i = 0; i < count; i++) {
+        const angle = Math.random() * Math.PI * 2;
+        const speed = Math.random() * 4.6 + 1.0;
+        sparkles.push({
+          x,
+          y,
+          vx: Math.cos(angle) * speed,
+          vy: Math.sin(angle) * speed - 1.1,
+          r: Math.random() * 2.8 + 1.2,
+          color: colors[Math.floor(Math.random() * colors.length)],
+          life: 1,
+          decay: Math.random() * 0.02 + 0.014,
+        });
+      }
+    }
+
+    function spawnFireflies(count = 36) {
+      for (let i = 0; i < count; i++) {
+        fireflies.push({
+          x: Math.random() * width,
+          y: height + Math.random() * 140,
+          r: Math.random() * 2.8 + 1.5,
+          vy: Math.random() * 0.9 + 0.45,
+          sway: Math.random() * Math.PI * 2,
+          alpha: Math.random() * 0.65 + 0.35,
+        });
+      }
+    }
+
+    function animate() {
+      ctx.clearRect(0, 0, width, height);
+
+      // Warm Golden Bokeh Orbs
+      for (const orb of bokehOrbs) {
+        orb.x += orb.vx;
+        orb.y += orb.vy;
+        if (orb.y < -orb.r * 2) {
+          orb.y = height + orb.r;
+          orb.x = Math.random() * width;
+        }
+        const boost = extraWarmthActive ? 1.85 : 1;
+        const grad = ctx.createRadialGradient(orb.x, orb.y, 0, orb.x, orb.y, orb.r);
+        grad.addColorStop(0, `rgba(255, 226, 148, ${Math.min(0.48, orb.alpha * boost)})`);
+        grad.addColorStop(1, 'rgba(255, 226, 148, 0)');
+        ctx.fillStyle = grad;
+        ctx.beginPath();
+        ctx.arc(orb.x, orb.y, orb.r, 0, Math.PI * 2);
+        ctx.fill();
+      }
+
+      // Multi-Layered Snowflakes
+      for (const flake of snowLayers) {
+        flake.phase += 0.015;
+        flake.y += flake.vy;
+        flake.x += flake.drift + Math.sin(flake.phase) * 0.32;
+
+        if (flake.y > height + 10) {
+          flake.y = -10;
+          flake.x = Math.random() * width;
+        }
+        if (flake.x > width + 10) flake.x = -10;
+        if (flake.x < -10) flake.x = width + 10;
+
+        ctx.beginPath();
+        ctx.arc(flake.x, flake.y, flake.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 255, 255, ${flake.alpha})`;
+        ctx.fill();
+      }
+
+      // Rising Golden Fireflies (Page 5 Finale)
+      for (const fly of fireflies) {
+        fly.sway += 0.03;
+        fly.y -= fly.vy;
+        fly.x += Math.sin(fly.sway) * 0.55;
+        if (fly.y < -20) {
+          fly.y = height + 20;
+          fly.x = Math.random() * width;
+        }
+
+        const glow = 0.55 + 0.45 * Math.sin(fly.sway * 2);
+        ctx.beginPath();
+        ctx.arc(fly.x, fly.y, fly.r, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(255, 228, 132, ${fly.alpha * glow})`;
+        ctx.shadowColor = '#ffd97d';
+        ctx.shadowBlur = 12;
+        ctx.fill();
+        ctx.shadowBlur = 0;
+      }
+
+      // Festive Sparkles & Confetti Bursts
+      for (let i = sparkles.length - 1; i >= 0; i--) {
+        const s = sparkles[i];
+        s.x += s.vx;
+        s.y += s.vy;
+        s.vy += 0.05;
+        s.life -= s.decay;
+
+        if (s.life <= 0) {
+          sparkles.splice(i, 1);
+          continue;
+        }
+
+        ctx.globalAlpha = s.life;
+        ctx.beginPath();
+        ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2);
+        ctx.fillStyle = s.color;
+        ctx.fill();
+        ctx.globalAlpha = 1;
+      }
+
+      requestAnimationFrame(animate);
+    }
+
+    window.addEventListener('resize', () => {
+      resizeCanvas();
+      initWinterParticles();
+    });
+
+    window.onload = function () {
+      updateNav();
+      renderVerseDots();
+      resizeCanvas();
+      initWinterParticles();
+      animate();
+    };
+  </script>
+</body>
+</html>
